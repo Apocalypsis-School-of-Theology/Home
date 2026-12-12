@@ -1,0 +1,86 @@
+{
+  "project": "Apocalypsis School of Theology — Enhanced Original Website",
+  "architecture": "Static front-end website: HTML, CSS, vanilla JavaScript, image files and local JSON.",
+  "source": "The supplied original website package.",
+  "preserved": {
+    "images": [
+      "advanced-christian-theology.jpg",
+      "theology-classroom.jpg",
+      "theology-library.jpg",
+      "biblical-languages.jpg",
+      "ark-of-the-covenant.jpg",
+      "ancient-scrolls.jpg",
+      "computational-theology.jpg"
+    ],
+    "google_documents": [
+      {
+        "title": "Classroom Blackboard",
+        "id": "1jaFcpsH8SJT5tbnC8gAbliI3Xo-kMCwE-bjWiIVns9s"
+      },
+      {
+        "title": "Supplementary Study Document",
+        "id": "1wmb8S8QwENLc50tGofu8hwadj6zKmFS4z3QTEm9hgAE"
+      },
+      {
+        "title": "Study Document 2",
+        "id": "1BfcJERBH10cQU5rogiI-6dvFVBKYk_EygSmlI49CAsw"
+      },
+      {
+        "title": "Study Document 3",
+        "id": "1QIT24RHEZ-dfQ9kPM3YuJItwzeNO30Wegac8AFxlAoQ"
+      },
+      {
+        "title": "Study Document 4",
+        "id": "1FxRrTEQ1ScvMXgJSohYDnS6BpXTZHcr-UVw6mViWZFk"
+      }
+    ],
+    "pages": [
+      "index.html",
+      "about.html",
+      "programmes.html",
+      "lessons.html",
+      "lesson-introduction.html",
+      "lesson-definitions.html",
+      "lesson-discovery.html",
+      "lesson-biblical-examples.html",
+      "bible-study.html",
+      "bible-reader.html",
+      "concordance.html",
+      "dictionary.html",
+      "references.html",
+      "classroom.html",
+      "supplementary-reader.html",
+      "research-lab.html",
+      "media.html",
+      "library.html",
+      "reading-plan.html",
+      "privacy.html",
+      "accessibility.html",
+      "admin.html"
+    ]
+  },
+  "enhancements": [
+    "Shared action spinner and navigation progress feedback",
+    "Responsive accessible navigation",
+    "Direct Google Docs read-only previews",
+    "Classroom and supplementary document list loading states",
+    "Local research lab statistics including words, characters, sentences, paragraphs and frequency",
+    "YouTube URL validation and iframe loading feedback",
+    "Lesson catalogue filtering",
+    "Preserved local lesson speech synthesis",
+    "Accessible focus indicators and reduced-motion support",
+    "Restored all original homepage content areas and redesigned them in the existing navy/gold visual identity",
+    "Expanded the featured study modules to include all six supplied subject areas",
+    "Restored the full study-tools and supplementary learning destinations on the homepage",
+    "Added browser-only supplementary text-to-speech for pasted text and local TXT files",
+    "Added a clear action for the browser-local author image preview",
+    "Verified and wired public Latin Vulgate Bible Reader and Concordance adapters through GetBible v3"
+  ],
+  "static_only_notes": [
+    "No online login, backend, Firebase, database, Apps Script, or authoring dashboard.",
+    "Google Docs displays in its own read-only preview subject to the document owner’s sharing permissions.",
+    "The browser cannot extract text from a cross-origin Google Docs frame; supplementary speech reads pasted text or a local TXT file.",
+    "External Bible APIs and YouTube require an internet connection and remain subject to provider availability.",
+    "The Research Lab and author-image preview operate locally in the visitor’s browser."
+  ]
+}
