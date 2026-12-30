@@ -4,18 +4,20 @@
    ========================================================================== */
 (function () {
   "use strict";
-  var article = document.getElementById("lesson-article");
-  if (!article) return;
+  var articles = Array.prototype.slice.call(document.querySelectorAll("article.article"));
+  if (!articles.length) return;
   var $ = function (id) { return document.getElementById(id); };
 
   window.Apoc.initTextSize($("size-dec"), $("size-reset"), $("size-inc"), $("size-value"));
 
   function lessonText() {
-    var clone = article.cloneNode(true);
-    clone.querySelectorAll(".no-speech").forEach(function (n) { n.remove(); });
-    // Put a pause (full stop) after headings so they are not run into the next sentence.
-    clone.querySelectorAll("h2, h3, h4").forEach(function (h) { if (!/[.!?:]$/.test(h.textContent.trim())) h.textContent = h.textContent.trim() + "."; });
-    return clone.innerText || clone.textContent;
+    return articles.map(function (article) {
+      var clone = article.cloneNode(true);
+      clone.querySelectorAll(".no-speech").forEach(function (n) { n.remove(); });
+      // Put a pause (full stop) after headings so they are not run into the next sentence.
+      clone.querySelectorAll("h2, h3, h4").forEach(function (h) { if (!/[.!?:]$/.test(h.textContent.trim())) h.textContent = h.textContent.trim() + "."; });
+      return clone.innerText || clone.textContent;
+    }).join("\n");
   }
 
   window.ApocSpeech.create({
